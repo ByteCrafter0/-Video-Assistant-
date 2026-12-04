@@ -33,7 +33,8 @@ tiktoken>=0.7.0                   # Token counting for text splitting
 streamlit>=1.35.0
 streamlit-extras>=0.4.0           # Additional Streamlit widgets / utilities
 watchdog>=4.0.0                   # File-change watcher (improves Streamlit hot-reload)
-
+openai-whisper
+yt-dlp
 # ── PDF & TXT Export ──────────────────────────────────────────────────────────
 reportlab>=4.2.0                  # PDF generation
 fpdf2>=2.7.9                      # Lightweight alternative PDF library
@@ -44,3 +45,5 @@ numpy>=1.26.0
 tqdm>=4.66.0                      # Progress bars
 requests>=2.32.0
 langchain_chroma
+streamlit
+python-dotenv
